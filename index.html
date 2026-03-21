@@ -2,12 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="xFF4nTGyg9t0_kY3JQ70IPKtAGugPWAnyI0Ja3LcY20" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Frelapp — Pilotez votre activité freelance sur toutes vos plateformes</title>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
   :root {
     --black: #0f1629;
     --white: #ffffff;
@@ -28,9 +29,9 @@
     --font-body: 'Geist', sans-serif;
     --font-serif: 'Geist', sans-serif;
   }
-
+ 
   html { scroll-behavior: smooth; }
-
+ 
   body {
     background: var(--white);
     color: var(--ink);
@@ -39,7 +40,7 @@
     line-height: 1.6;
     overflow-x: hidden;
   }
-
+ 
   /* ─── NAV ─── */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
@@ -70,7 +71,7 @@
     text-decoration: none;
   }
   .nav-cta:hover { background: var(--navy-mid); transform: translateY(-1px); }
-
+ 
   /* ─── HERO ─── */
   .hero {
     min-height: 100vh;
@@ -80,20 +81,20 @@
     position: relative;
     overflow: hidden;
   }
-
+ 
   .hero-noise {
     position: absolute; inset: 0; z-index: 0;
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
     pointer-events: none;
   }
-
+ 
   .hero-blob {
     position: absolute; top: -120px; left: 50%; transform: translateX(-50%);
     width: 700px; height: 500px;
     background: radial-gradient(ellipse, rgba(59,130,246,0.08) 0%, transparent 70%);
     pointer-events: none; z-index: 0;
   }
-
+ 
   .hero-tag {
     display: inline-flex; align-items: center; gap: 8px;
     background: var(--navy-light);
@@ -114,7 +115,7 @@
     0%,100% { opacity: 1; transform: scale(1); }
     50% { opacity: 0.5; transform: scale(1.3); }
   }
-
+ 
   h1 {
     font-family: var(--font-display);
     font-size: clamp(42px, 7vw, 80px);
@@ -140,7 +141,7 @@
     opacity: 0.25;
     border-radius: 2px;
   }
-
+ 
   .hero-sub {
     font-size: clamp(16px, 2vw, 20px);
     color: var(--muted);
@@ -150,7 +151,7 @@
     position: relative; z-index: 1;
     animation: fadeUp .6s .2s ease both;
   }
-
+ 
   .hero-stats {
     display: flex; gap: 40px; justify-content: center; flex-wrap: wrap;
     margin-bottom: 56px;
@@ -165,18 +166,18 @@
     display: block;
   }
   .hero-stat-label { font-size: 13px; color: var(--muted); }
-
+ 
   .hero-divider {
     width: 1px; height: 40px;
     background: var(--border);
     align-self: center;
   }
-
+ 
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
   }
-
+ 
   .problem-strip {
     background: var(--navy);
     color: var(--white);
@@ -192,7 +193,7 @@
   }
   .problem-strip h2 span { color: #fff; }
   .problem-strip p { color: rgba(255,255,255,0.75); font-size: 16px; max-width: 500px; margin: 0 auto 40px; }
-
+ 
   .problem-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -211,7 +212,7 @@
     display: block; margin-bottom: 8px;
   }
   .problem-card-label { font-size: 14px; color: var(--muted); line-height: 1.5; font-weight: 500; }
-
+ 
   /* ─── FEATURES ─── */
   .features {
     padding: 100px 40px;
@@ -230,7 +231,7 @@
     color: var(--ink); margin-bottom: 56px;
     max-width: 600px;
   }
-
+ 
   .features-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -268,7 +269,7 @@
     background: var(--navy-light); color: var(--navy);
   }
   .feature-tag.green { background: var(--green-light); color: #1a9471; }
-
+ 
   /* ─── SAVINGS CALC TEASER ─── */
   .calc-teaser {
     background: var(--cream);
@@ -284,7 +285,7 @@
     letter-spacing: -0.8px; margin-bottom: 8px;
   }
   .calc-teaser p { color: var(--muted); margin-bottom: 32px; }
-
+ 
   .calc-row {
     display: flex; gap: 16px; flex-wrap: wrap;
     justify-content: center; align-items: center; margin-bottom: 24px;
@@ -319,7 +320,7 @@
   }
   .calc-result-label { font-size: 15px; color: rgba(255,255,255,0.85); font-weight: 500; }
   .calc-result-detail { font-size: 13px; color: rgba(255,255,255,0.55); margin-top: 6px; }
-
+ 
   /* ─── FORM SECTION ─── */
   /* already navy */
     padding: 100px 40px;
@@ -350,23 +351,23 @@
   }
   .form-section-title span { color: var(--navy); }
   .form-section-sub { color: rgba(245,243,238,0.5); font-size: 16px; margin-bottom: 48px; }
-
+ 
   .form-card {
     background: var(--white);
     border-radius: 24px;
     padding: 40px;
   }
-
+ 
   /* ─── FORM STYLES ─── */
   .prog-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; display: flex; justify-content: space-between; }
   .prog-bar { height: 3px; background: var(--cream); border-radius: 2px; margin-bottom: 32px; }
   .prog-fill { height: 100%; background: var(--navy); border-radius: 2px; transition: width .4s ease; }
-
+ 
   .form-step { display: none; }
   .form-step.active { display: block; }
   .form-step-title { font-family: var(--font-display); font-size: 22px; font-weight: 700; letter-spacing: -0.5px; color: var(--ink); margin-bottom: 6px; }
   .form-step-sub { font-size: 14px; color: var(--muted); margin-bottom: 28px; line-height: 1.5; }
-
+ 
   .fld { margin-bottom: 18px; }
   .fld label { display: block; font-size: 13px; font-weight: 500; color: var(--ink); margin-bottom: 6px; }
   .fld input[type="text"], .fld input[type="email"], .fld textarea {
@@ -381,7 +382,7 @@
   .fld input:focus, .fld textarea:focus { border-color: var(--navy); }
   .fld textarea { resize: vertical; min-height: 80px; }
   .fld-hint { font-size: 12px; color: var(--muted); font-weight: 400; margin-left: 4px; }
-
+ 
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip {
     padding: 7px 14px; border-radius: 6px;
@@ -395,27 +396,27 @@
   .chip.sel { background: var(--navy-light); border-color: var(--navy); color: var(--navy); font-weight: 500; }
   .chip .cbadge { font-size: 10px; padding: 1px 5px; border-radius: 8px; background: var(--cream); color: var(--muted); }
   .chip.sel .cbadge { background: var(--navy-mid); color: #fff; }
-
+ 
   .ca-display { text-align: center; margin: 12px 0; }
   .ca-big { font-family: var(--font-display); font-size: 36px; font-weight: 800; color: var(--ink); }
   .ca-sub { font-size: 13px; color: var(--muted); }
   .slider-labels { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 4px; }
-
+ 
   .distrib-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
   .distrib-label { font-size: 13px; color: var(--muted); width: 130px; flex-shrink: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .distrib-pct { font-size: 13px; font-weight: 500; color: var(--ink); width: 34px; text-align: right; }
   .distrib-comm { font-size: 12px; color: var(--navy); font-weight: 500; width: 68px; text-align: right; }
-
+ 
   .preview-box { background: var(--navy-light); border-radius: 12px; padding: 14px 16px; margin-top: 14px; }
   .preview-title { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--navy); margin-bottom: 8px; }
   .preview-row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 3px; color: #2563eb; }
   .preview-total { border-top: 1px solid rgba(107,92,231,0.2); margin-top: 8px; padding-top: 8px; }
   .preview-total .preview-row { font-weight: 600; font-size: 16px; color: var(--navy); }
-
+ 
   .star-row { display: flex; gap: 8px; }
   .star { font-size: 30px; cursor: pointer; color: var(--border); transition: color .1s; }
   .star.lit { color: var(--navy); }
-
+ 
   .form-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 28px; }
   .btn-next {
     background: var(--navy); color: #fff;
@@ -433,7 +434,7 @@
     color: var(--muted); cursor: pointer;
   }
   .btn-back:hover { border-color: var(--ink); color: var(--ink); }
-
+ 
   /* MERCI */
   .merci { text-align: center; padding: 16px 0; }
   .merci-icon { font-size: 52px; margin-bottom: 16px; }
@@ -449,7 +450,7 @@
   .merci-big { font-family: var(--font-display); font-size: 40px; font-weight: 800; color: #fff; }
   .merci-big-label { font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 4px; }
   .merci-breakdown { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 8px; line-height: 1.6; }
-
+ 
   /* ─── FOOTER ─── */
   footer {
     background: var(--navy);
@@ -461,14 +462,14 @@
   .footer-logo { font-family: var(--font-display); font-weight: 800; font-size: 18px; color: var(--white); }
   .footer-logo span { color: var(--navy-mid); }
   .footer-copy { font-size: 13px; color: rgba(245,243,238,0.35); }
-
+ 
   /* ─── RESPONSIVE ─── */
   @media (max-width: 768px) {
-
+ 
     /* Empêcher le débordement horizontal */
     body { overflow-x: hidden; }
     * { max-width: 100%; }
-
+ 
     /* Bouton hero — pleine largeur, texte visible */
     .hero a.nav-cta {
       width: 100%;
@@ -478,10 +479,10 @@
       box-sizing: border-box;
       white-space: normal;
     }
-
+ 
     /* Feature cards bien cadrées */
     .feature-card { padding: 22px 18px; }
-
+ 
     /* NAV — logo petit, bouton compact, pas de débordement */
     nav { padding: 12px 16px; gap: 8px; }
     .nav-logo { font-size: 16px; flex-shrink: 0; }
@@ -491,7 +492,7 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
-
+ 
     /* HERO */
     .hero { padding: 100px 16px 60px; }
     .hero h1 { font-size: clamp(24px, 7vw, 36px); }
@@ -499,19 +500,19 @@
     .hero-stats { flex-direction: column; gap: 16px; align-items: center; width: 100%; }
     .hero-divider { display: none; }
     .hero-stat { text-align: center; }
-
+ 
     /* PROBLEM STRIP */
     .problem-strip { padding: 60px 16px; }
     .problem-cards { grid-template-columns: 1fr 1fr; gap: 10px; }
     .problem-card-num { font-size: 28px; }
     .problem-card { padding: 18px 14px; }
-
+ 
     /* FEATURES */
     .features { padding: 60px 16px; }
     .features-grid { grid-template-columns: 1fr; gap: 12px; }
     .feature-card.wide { grid-column: 1; }
     .feature-card.wide > div { flex-direction: column !important; }
-
+ 
     /* CALCULATRICE */
     #calculatrice { padding: 60px 16px; }
     #calculatrice > div { 
@@ -524,11 +525,11 @@
       word-break: keep-all;
       white-space: nowrap;
     }
-
+ 
     /* QUESTIONNAIRE */
     #questionnaire { padding: 60px 16px; }
     #q-card { padding: 20px 16px !important; width: 100%; box-sizing: border-box; }
-
+ 
     /* Chips : 2 colonnes, taille correcte */
     .q-chips { 
       display: grid; 
@@ -541,7 +542,7 @@
       text-align: center;
       line-height: 1.3;
     }
-
+ 
     /* Boutons navigation questionnaire — restent dans la card */
     #q-nav { 
       display: flex;
@@ -565,12 +566,12 @@
       box-sizing: border-box;
       text-align: center;
     }
-
+ 
     /* Grille nom/prénom : 1 colonne */
     #qs-8 div[style*="grid-template-columns"] { 
       grid-template-columns: 1fr !important; 
     }
-
+ 
     /* FOOTER */
     footer { 
       padding: 32px 16px; 
@@ -579,13 +580,13 @@
       gap: 8px; 
     }
   }
-
+ 
   @media (max-width: 400px) {
     .q-chips { grid-template-columns: 1fr; }
     .problem-cards { grid-template-columns: 1fr 1fr; }
     .nav-cta { font-size: 11px; padding: 7px 10px; }
   }
-
+ 
   /* input range custom */
   input[type=range] {
     -webkit-appearance: none; appearance: none;
@@ -601,29 +602,29 @@
 </style>
 </head>
 <body>
-
+ 
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">Frel<span>app</span></a>
   <a href="#questionnaire" class="nav-cta">Répondre au questionnaire →</a>
 </nav>
-
+ 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-noise"></div>
   <div class="hero-blob"></div>
-
+ 
   <div class="hero-tag">
     <span class="hero-tag-dot"></span>
     Accès anticipé · France · Inscription gratuite
   </div>
-
+ 
   <h1>Vos commissions de plateforme vous coûtent <span class="accent">plusieurs milliers d'euros par an.</span></h1>
-
+ 
   <p class="hero-sub">
     Frelapp centralise toutes vos plateformes freelance, calcule précisément ce que vous perdez en commissions et vous indique comment optimiser votre mix de distribution.
   </p>
-
+ 
   <div class="hero-stats">
     <div class="hero-stat">
       <span class="hero-stat-num">1,1M</span>
@@ -640,17 +641,17 @@
       <span class="hero-stat-label">outil centralisé disponible aujourd'hui</span>
     </div>
   </div>
-
+ 
   <a href="#calculatrice" class="nav-cta" style="font-size:16px;padding:14px 32px;">
     Calculer mes commissions perdues
   </a>
 </section>
-
+ 
 <!-- PROBLEM STRIP -->
 <section class="problem-strip">
   <h2>Les plateformes prélèvent leur commission. <span>Chaque mission.</span></h2>
   <p>Voici les taux exacts que vous payez actuellement, souvent sans en avoir calculé le montant annuel total.</p>
-
+ 
   <div class="problem-cards">
     <div class="problem-card">
       <span class="problem-card-num">10%</span>
@@ -670,12 +671,12 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- FEATURES -->
 <section class="features">
   <div class="section-eyebrow">Fonctionnalités principales</div>
   <h2 class="section-title">Une plateforme centrale pour piloter votre activité freelance.</h2>
-
+ 
   <div class="features-grid">
     <div class="feature-card">
       <div class="feature-icon">€</div>
@@ -683,14 +684,14 @@
       <div class="feature-desc">Renseignez votre chiffre d'affaires par plateforme. Frelapp calcule le montant exact prélevé chaque année et identifie les leviers pour réduire cette charge.</div>
       <span class="feature-tag">Résultat chiffré et actionnable</span>
     </div>
-
+ 
     <div class="feature-card">
       <div class="feature-icon green">↗</div>
       <div class="feature-title">Recommandations de distribution</div>
       <div class="feature-desc">En fonction de votre secteur, de votre expérience et de vos plateformes actuelles, Frelapp vous indique le mix optimal pour maximiser vos revenus nets.</div>
       <span class="feature-tag green">Basé sur vos données réelles</span>
     </div>
-
+ 
     <div class="feature-card wide">
       <div style="display:flex;gap:32px;align-items:center;flex-wrap:wrap;">
         <div style="flex:1;min-width:240px;">
@@ -717,14 +718,14 @@
         </div>
       </div>
     </div>
-
+ 
     <div class="feature-card">
       <div class="feature-icon">≈</div>
       <div class="feature-title">Positionnement tarifaire</div>
       <div class="feature-desc">Comparez vos tarifs journaliers avec ceux des freelances de votre domaine, de votre ville et de votre niveau d'expérience. Des données de marché actualisées régulièrement.</div>
       <span class="feature-tag">Référence marché France</span>
     </div>
-
+ 
     <div class="feature-card">
       <div class="feature-icon">◎</div>
       <div class="feature-title">Tableau de bord centralisé</div>
@@ -733,24 +734,24 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- CALCULATRICE TEASER -->
 <section id="calculatrice" style="background: #0f1629; padding: 100px 40px;">
   <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
-
+ 
     <!-- Gauche : contrôles -->
     <div>
       <div style="font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--navy); margin-bottom:16px;">Calculatrice</div>
       <h2 style="font-family:var(--font-display); font-size:clamp(26px,3.5vw,38px); font-weight:800; color:#fff; line-height:1.15; margin-bottom:12px; letter-spacing:-1px;">Combien perdez-vous<br>en commissions ?</h2>
       <p style="color:rgba(255,255,255,0.5); font-size:15px; margin-bottom:40px;">Ajustez votre CA et sélectionnez votre plateforme. Le résultat est immédiat.</p>
-
+ 
       <div style="margin-bottom:28px;">
         <div style="font-size:13px; font-weight:500; color:rgba(255,255,255,0.5); margin-bottom:10px;">Chiffre d'affaires annuel</div>
         <div style="font-size:42px; font-weight:800; color:#fff; margin-bottom:12px; font-family:var(--font-display);" id="teaser-ca-val">30 000 €</div>
         <input type="range" id="teaser-ca" min="0" max="11" step="1" value="5" oninput="updateTeaser()" style="width:100%; accent-color:var(--navy);">
         <div style="display:flex; justify-content:space-between; font-size:12px; color:rgba(255,255,255,0.3); margin-top:6px;"><span>0 €</span><span>50k €</span><span>100k+ €</span></div>
       </div>
-
+ 
       <div>
         <div style="font-size:13px; font-weight:500; color:rgba(255,255,255,0.5); margin-bottom:12px;">Plateforme principale</div>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
@@ -762,7 +763,7 @@
         </div>
       </div>
     </div>
-
+ 
     <!-- Droite : résultat -->
     <div style="text-align:center;">
       <div style="background:var(--navy); border-radius:24px; padding:52px 40px;">
@@ -773,23 +774,23 @@
         <a href="#questionnaire" style="display:inline-block; margin-top:32px; background:#fff; color:#0f1629; font-family:var(--font-body); font-size:14px; font-weight:600; padding:14px 28px; border-radius:6px; text-decoration:none; transition:opacity .2s;" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">Répondre au questionnaire →</a>
       </div>
     </div>
-
+ 
   </div>
 </section>
-
+ 
 <!-- QUESTIONNAIRE -->
 <section id="questionnaire" style="padding: 100px 40px; background: var(--cream);">
   <div style="max-width: 680px; margin: 0 auto;">
-
+ 
     <div style="text-align:center; margin-bottom: 56px;">
       <div style="display:inline-block; background:var(--navy-light); color:var(--navy); font-size:13px; font-weight:500; padding:6px 16px; border-radius:6px; margin-bottom:16px;">Questionnaire · 3 min</div>
       <h2 style="font-family:var(--font-display); font-size:clamp(26px,4vw,38px); font-weight:700; color:var(--ink); line-height:1.2; margin-bottom:14px;">Aidez-nous à construire<br>le bon produit.</h2>
       <p style="color:var(--muted); font-size:16px; max-width:480px; margin:0 auto;">Vos réponses guident directement ce qu'on développe en premier. Anonyme, 8 questions.</p>
     </div>
-
+ 
     <!-- CARD QUESTIONNAIRE -->
     <div id="q-card" style="background:#fff; border-radius:16px; border:1px solid var(--border); padding:40px; box-shadow:0 4px 24px rgba(0,0,0,0.06); box-sizing:border-box; width:100%;">
-
+ 
       <!-- PROGRESS -->
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
         <span id="q-label" style="font-size:13px; font-weight:500; color:var(--muted);">Question 1 sur 8</span>
@@ -798,7 +799,7 @@
       <div style="height:4px; background:var(--border); border-radius:2px; margin-bottom:36px;">
         <div id="q-fill" style="height:100%; background:var(--navy); border-radius:2px; transition:width .4s ease; width:12%;"></div>
       </div>
-
+ 
       <!-- Q1 : Domaine -->
       <div class="q-step active" id="qs-1">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Profil</div>
@@ -816,7 +817,7 @@
           <div class="q-chip" onclick="qSingle(this,1)">🔧 Autre</div>
         </div>
       </div>
-
+ 
       <!-- Q2 : Ancienneté -->
       <div class="q-step" id="qs-2">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Profil</div>
@@ -830,7 +831,7 @@
           <div class="q-chip" onclick="qSingle(this,2)">👑 Plus de 5 ans</div>
         </div>
       </div>
-
+ 
       <!-- Q3 : Plateformes -->
       <div class="q-step" id="qs-3">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Activité</div>
@@ -848,7 +849,7 @@
           <div class="q-chip q-multi" onclick="qMulti(this,3)">Aucune pour l'instant</div>
         </div>
       </div>
-
+ 
       <!-- Q4 : Galères -->
       <div class="q-step" id="qs-4">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Problèmes</div>
@@ -865,7 +866,7 @@
           <div class="q-chip q-multi" onclick="qMulti(this,4)">Trouver des clients réguliers</div>
         </div>
       </div>
-
+ 
       <!-- Q5 : Features souhaitées -->
       <div class="q-step" id="qs-5">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Produit</div>
@@ -880,7 +881,7 @@
           <div class="q-chip" onclick="qSingle(this,5)">Score de cohérence entre mes profils</div>
         </div>
       </div>
-
+ 
       <!-- Q6 : Améliorations -->
       <div class="q-step" id="qs-6">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Produit</div>
@@ -888,7 +889,7 @@
         <div style="font-size:14px; color:var(--muted); margin-bottom:24px;">Soyez direct — c'est ce genre de retour qui compte le plus.</div>
         <textarea id="q-amelio" placeholder="Ex : j'aimerais pouvoir exporter mes données, avoir une app mobile, comparer avec d'autres freelances de ma région..." style="width:100%; min-height:120px; padding:14px 16px; border:1px solid var(--border); border-radius:8px; font-family:var(--font-body); font-size:15px; color:var(--ink); resize:vertical; outline:none; line-height:1.6;" onfocus="this.style.borderColor='var(--navy)'" onblur="this.style.borderColor='var(--border)'"></textarea>
       </div>
-
+ 
       <!-- Q7 : Budget -->
       <div class="q-step" id="qs-7">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Intérêt</div>
@@ -902,7 +903,7 @@
           <div class="q-chip" onclick="qSingle(this,7)">Plus, si le ROI est prouvé</div>
         </div>
       </div>
-
+ 
       <!-- Q8 : Nom + Prénom + Email + intérêt -->
       <div class="q-step" id="qs-8">
         <div style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--navy); margin-bottom:10px;">Contact</div>
@@ -932,7 +933,7 @@
           <div class="q-chip" onclick="qSingle(this,8)" style="font-size:22px; padding:10px 18px;">🚀</div>
         </div>
       </div>
-
+ 
       <!-- MERCI -->
       <div class="q-step" id="qs-merci" style="text-align:center; padding: 20px 0;">
         <div style="font-size:52px; margin-bottom:16px;">🙌</div>
@@ -940,17 +941,17 @@
         <div style="font-size:15px; color:var(--muted); margin-bottom:28px; max-width:400px; margin-left:auto; margin-right:auto;">Chaque réponse compte. Vous serez parmi les premiers informés du lancement de Frelapp.</div>
         <div id="q-summary" style="background:var(--cream); border-radius:12px; padding:20px; text-align:left; font-size:14px; color:var(--ink); line-height:2;"></div>
       </div>
-
+ 
       <!-- NAV BUTTONS -->
       <div id="q-nav" style="display:flex; justify-content:center; align-items:center; margin-top:32px; width:100%; box-sizing:border-box; overflow:hidden;">
         <button id="q-back" onclick="qPrev()" style="background:none; border:1px solid var(--border); border-radius:6px; padding:10px 16px; font-family:var(--font-body); font-size:14px; color:var(--muted); cursor:pointer; visibility:hidden; white-space:nowrap; position:absolute; left:16px;">← Retour</button>
         <button id="q-next" onclick="qNext()" style="background:var(--navy); color:#fff; border:none; border-radius:6px; padding:12px 32px; font-family:var(--font-body); font-size:15px; font-weight:500; cursor:pointer; transition:background .2s; opacity:.4; pointer-events:none; white-space:nowrap;">Continuer →</button>
       </div>
     </div>
-
+ 
   </div>
 </section>
-
+ 
 <style>
   .q-step { display:none; }
   .q-step.active { display:block; animation: fadeUp .35s ease both; }
@@ -971,13 +972,13 @@
   .q-chip.sel { background: var(--navy-light); border-color: var(--navy); color: var(--navy); }
   #q-next:hover:not([style*="pointer-events:none"]) { background: var(--navy-mid) !important; }
 </style>
-
+ 
 <script>
 /* ─── QUESTIONNAIRE ─── */
 const Q_TOTAL = 8;
 let qStep = 1;
 const QD = { prenom:'', nom:'', domaine:'', anciennete:'', plateformes:[], galeres:[], feature:'', amelio:'', budget:'', email:'', interet:'' };
-
+ 
 function qSingle(el, q) {
   el.closest('.q-chips').querySelectorAll('.q-chip').forEach(c => c.classList.remove('sel'));
   el.classList.add('sel');
@@ -989,7 +990,7 @@ function qSingle(el, q) {
   else if (q===8) QD.interet = el.textContent.trim();
   qUnlock();
 }
-
+ 
 function qMulti(el, q) {
   el.classList.toggle('sel');
   const vals = [...el.closest('.q-chips').querySelectorAll('.q-chip.sel')].map(c => c.childNodes[0].textContent.trim());
@@ -997,24 +998,24 @@ function qMulti(el, q) {
   else if (q===4) QD.galeres = vals;
   qUnlock();
 }
-
+ 
 function qUnlock() {
   const btn = document.getElementById('q-next');
   btn.style.opacity = '1';
   btn.style.pointerEvents = 'auto';
 }
-
+ 
 function qNext() {
   if (qStep === 6) { QD.amelio = document.getElementById('q-amelio').value; qUnlock(); }
   if (qStep === Q_TOTAL) { qShowMerci(); return; }
   qStep++;
   qShow(qStep);
 }
-
+ 
 function qPrev() {
   if (qStep > 1) { qStep--; qShow(qStep); }
 }
-
+ 
 function qShow(n) {
   document.querySelectorAll('.q-step').forEach(s => s.classList.remove('active'));
   document.getElementById('qs-' + n).classList.add('active');
@@ -1038,7 +1039,7 @@ function qShow(n) {
     btn.style.pointerEvents = already ? 'auto' : 'none';
   }
 }
-
+ 
 function qShowMerci() {
   QD.prenom = document.getElementById('q-prenom').value;
   QD.nom = document.getElementById('q-nom').value;
@@ -1063,10 +1064,10 @@ function qShowMerci() {
   document.getElementById('q-summary').innerHTML = lines.join('<br>');
   envoyerBrevo();
 }
-
+ 
 async function envoyerBrevo() {
   const BREVO_API_KEY = 'BREVO_API_KEY';
-
+ 
   // 1. Ajouter le contact dans Brevo si email renseigné
   if (QD.email) {
     try {
@@ -1096,7 +1097,7 @@ async function envoyerBrevo() {
       });
     } catch(e) { console.log('Contact Brevo:', e); }
   }
-
+ 
   // 2. Envoyer un email récapitulatif via Formspree
   try {
     await fetch('https://formspree.io/f/xeerdnab', {
@@ -1119,42 +1120,42 @@ async function envoyerBrevo() {
   } catch(e) { console.log('Formspree:', e); }
 }
 </script>
-
+ 
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">Frel<span>app</span></div>
   <div class="footer-copy">© 2026 Frelapp · Fait en France 🇫🇷 · Projet en cours de lancement</div>
 </footer>
-
+ 
 <script>
 /* ─── TEASER CALC ─── */
 const CA_VALS = [0,5000,10000,15000,20000,30000,40000,50000,60000,75000,100000,120000];
 const TAUX = { malt:0.10, comeup:0.20, codeur:0.04, upwork:0.12, fiverr:0.20 };
 let selectedPlats = new Set(['malt']);
-
+ 
 function updateTeaser() {
   const idx = parseInt(document.getElementById('teaser-ca').value);
   const ca = CA_VALS[idx];
   document.getElementById('teaser-ca-val').textContent = ca.toLocaleString('fr-FR') + ' €';
-
+ 
   if (selectedPlats.size === 0) {
     document.getElementById('teaser-result').textContent = '0 €';
     document.getElementById('teaser-detail').textContent = 'Sélectionnez une plateforme';
     return;
   }
-
+ 
   // Moyenne des taux sélectionnés
   const taux = [...selectedPlats].map(p => TAUX[p]);
   const tauxMoyen = taux.reduce((a,b) => a+b, 0) / taux.length;
   const comm = Math.round(ca * tauxMoyen);
-
+ 
   document.getElementById('teaser-result').textContent = comm.toLocaleString('fr-FR') + ' €';
   const detail = selectedPlats.size > 1
     ? `Taux moyen de ${Math.round(tauxMoyen*100)}% sur ${selectedPlats.size} plateformes`
     : `Soit ${Math.round(comm/12).toLocaleString('fr-FR')} €/mois qui partent à la plateforme`;
   document.getElementById('teaser-detail').textContent = detail;
 }
-
+ 
 function selectTeaser(el, key) {
   if (selectedPlats.has(key)) {
     if (selectedPlats.size === 1) return; // garder au moins une sélection
